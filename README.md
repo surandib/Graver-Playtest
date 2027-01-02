@@ -1,44 +1,60 @@
 # Graver
 
-Dig a trench, lure the dead in and bury them. Survive ten waves and defeat the Bellkeeper, then choose **Keep Going** to see how long you last.
+Dig a trench, knock the dead into it and bury the whole pack. Survive ten waves and defeat the Bellkeeper. Then take your build underground or see how long you can last in **Endless Waves**.
 
 **[Download the latest Windows playtest](https://github.com/surandib/Graver-Playtest/releases/latest/download/Graver-Windows-x64.zip)**
 
 ## Play
 
-1. Download **Graver-Windows-x64.zip**. Skip GitHub’s automatic source archives. Extract the entire game ZIP into a new folder.
-2. Open `Graver.exe` alongside the `Engine` and `Graver` folders.
-3. Select **Play**. Pause with **Esc** to review the controls.
+1. Download **Graver-Windows-x64.zip** and extract the entire ZIP into a new folder. GitHub’s automatic source archives contain only this guide.
+2. Open **Graver.exe**. Keep the `Engine` and `Graver` folders next to it.
+3. Select **Play**. Choose **Loadout** before you start to try a different class.
 
 Requires Windows x64 and a DirectX 12 GPU with Shader Model 6. If Windows reports a missing Visual C++ runtime, run `Engine\Extras\Redist\en-us\vc_redist.x64.exe` from the extracted folder.
 
-| Action | Key |
-|---|---|
-| Move and look | WASD and mouse |
-| Dash and dig | Left Shift |
-| Bury enemies in an open trench and heal | E or right click |
-| Swing or hold for an overhead finish | Left click |
-| Roll | Space |
-| Jump | Left Ctrl |
-| Draw the Soul Bow with a full lantern | Hold C, then release |
-| Quake once unlocked | Q |
-| Browse upgrades at either shrine | Mouse wheel or left/right arrows |
-| Buy the selected upgrade | F |
+| Action | Keyboard and mouse | Controller |
+|---|---|---|
+| Dash and dig | Left Shift | B |
+| Bury an open trench | E or right click | Y |
+| Swing or hold for an overhead finish | Left click | X |
+| Roll | Space | LB |
+| Jump | Left Ctrl | A |
+| Class skill | R | D-pad up |
+| Use a relic | V | D-pad down |
+| Aim with a full lantern, release to shoot | Hold C | Hold LT |
+| Quake | Q | RT |
+| Browse upgrades at a shrine | Mouse wheel or left/right arrows | D-pad left/right |
+| Buy an upgrade | F | RB |
+
+Move with WASD and look with the mouse. Press Esc to pause. Use the arrow keys and Enter or the D-pad and A in menus.
 
 ## First night
 
-Start with two digging charges. Spend a token at the owl for a third. Bury ten enemies in one chain to get a spent charge back. On solid ground, use the shovel or roll through a hit and swing while the lantern glows blue.
+You start with two digging charges. Spend a token at the owl for a third. Bury ten enemies in one chain to get a charge back. When you run out, try rolling through a hit and swinging while your lantern glows blue.
 
-Watch the weather. Opening a sluice clears the squall, but a marked lightning strike will still land.
+From wave 2, dig through the violet rune to learn Quake. On wave 4, choose the Drowned Path or the Bone Gate. You can also ignore both.
+
+After beating the Bellkeeper, choose **Enter Mine** to keep fighting or **Save & Exit** to take a break. **Continue Mine** uses that save once. Confirming **New Run** discards it. Win once on each route to unlock **Enter Crypt**.
 
 ## Builds to try
 
-Each upgrade costs one token and lasts until your run ends. Browse with the mouse wheel or the left and right arrows. On a controller, use the D-pad and buy with RB. Enemies keep moving while you shop.
+Upgrades cost one token each and last for the run. Enemies keep moving while you shop.
 
-- **Counter archer.** Pick Reprisal and Soul Volley at the lantern. Roll through a hit to charge your lamp, then aim into a group.
-- **Gravedigger.** Pair Undertow with Bigger Slam at the owl. Bury a trench when more walkers are just outside the impact zone.
-- **Quake fighter.** Aftershock at the owl unlocks Quake. Stronger Spade at the lantern helps you land the shovel kills that recharge it.
-- **Powder runner.** Take Backdraft for a sprint after digging and Blastproof for larger keg blasts that spare you. Lightning still hurts.
+- **Avalanche** · Pair Pile Driver with Backdraft. Dig through a group, turn around and swing to send a shockwave through the survivors.
+- **Forked Lightning** · Pair Arc Shot with Soul Volley. Fire into a crowd to make lightning jump between enemies.
+- **Soul Well** · Pair Undertow with Soul Reap. Bury five at once to bank a second lantern charge.
+
+## Optional modes
+
+For a longer run or a quick practice session, open PowerShell in the extracted folder containing **Graver.exe** and run one of these commands.
+
+| Mode | Command |
+|---|---|
+| Extended campaign with the Catacombs and a hidden route | `.\Graver.exe -CityPreview` |
+| Mine practice with the extended route available | `.\Graver.exe -MinePreview -CityPreview` |
+| Weekly Expedition with a local best time | `.\Graver.exe -ExpeditionPreview` |
+
+Select **Play Mine** for practice or the weekly challenge. Practice and the weekly challenge award no campaign progress. Your loadout and options are shared with normal play.
 
 ## Help us playtest
 
