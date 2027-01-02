@@ -8,7 +8,15 @@ Dig a trench, knock the dead into it and bury the whole pack. Survive ten waves 
 
 1. Download **Graver-Windows-x64.zip** and extract the entire ZIP into a new folder. GitHub’s automatic source archives contain only this guide.
 2. Open **Graver.exe**. Keep the `Engine` and `Graver` folders next to it.
-3. Select **Play**. Choose **Loadout** before you start to try a different class.
+3. Select **Play** for the full campaign. To try a different class, choose **Loadout** before you start.
+
+## Campaign
+
+**Graveyard → Abandoned Mine → Catacombs**
+
+Defeat the Bellkeeper and choose **Enter Mine**. After the Hollow Miner, choose **Enter Catacombs**. A hidden route can take you even farther. No special launch options are needed.
+
+If you have a saved chapter, **Continue Mine** also includes the full campaign. The Catacombs and hidden route are bonus encounters. Your mine victory stands even if you fall there.
 
 Requires Windows x64 and a DirectX 12 GPU with Shader Model 6. If Windows reports a missing Visual C++ runtime, run `Engine\Extras\Redist\en-us\vc_redist.x64.exe` from the extracted folder.
 
@@ -46,11 +54,10 @@ Upgrades cost one token each and last for the run. Enemies keep moving while you
 
 ## Optional modes
 
-For a longer run or a quick practice session, open PowerShell in the extracted folder containing **Graver.exe** and run one of these commands.
+To skip straight to practice or try the weekly challenge, open PowerShell in the extracted folder containing **Graver.exe** and run one of these commands.
 
 | Mode | Command |
 |---|---|
-| Extended campaign with the Catacombs and a hidden route | `.\Graver.exe -CityPreview` |
 | Mine practice with the extended route available | `.\Graver.exe -MinePreview -CityPreview` |
 | Weekly Expedition with a local best time | `.\Graver.exe -ExpeditionPreview` |
 
